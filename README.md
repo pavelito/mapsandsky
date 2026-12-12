@@ -110,3 +110,4 @@ internal/worker/     job queue runner with retries and backoff
 
 Next milestone: `score` → `analyze` (Gemini) → `plan` → `render` for the first Reel.
 # mapsandsky
+# mapsandsky
